@@ -1,0 +1,16 @@
+{
+  "name": "sitemirror-mcp",
+  "version": "0.1.0",
+  "description": "Keyless website cloner MCP server. Mirrors pages and assets to disk, rewrites links to relative paths, extracts design tokens and serves the copy on localhost. No API key, no account, no AI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "sitemirror-mcp": "bin/sitemirror-mcp.js" },
+  "files": ["bin/", "src/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node bin/sitemirror-mcp.js",
+    "test": "node --test",
+    "selftest": "node scripts/selftest.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "website-cloner", "httrack", "wget", "static-site", "design-tokens"]
+}
